@@ -3,5 +3,5 @@ name = "Kanagawa"
 schema_version = 1
 version = "0.2.0"
 authors = ["Sai Nimmagadda <https://github.com/funsaized>"]
-description = "Kanagawa for Zed — Wave, Wave Blur, Dragon, and Lotus. Colors of Hokusai's Great Wave."
+description = "Kanagawa for Zed — Wave, Wave Blur, Dragon, and Lotus Contrast in Steel Blue, Foam White, and Dark."
 repository = "https://github.com/funsaized/kanagawa-zed-theme"
