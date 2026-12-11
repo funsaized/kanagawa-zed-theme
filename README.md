@@ -38,6 +38,9 @@ Based on Kanagawa Lotus, with warm parchment (`#f2ecbc`), ink-violet syntax, and
 
 A Solarized-style deep teal editor (`#002b36`) with Foam White docks (`#f6faf7`) and a sumi-ink terminal (`#1f1f28`).
 
+<img width="1854" height="1079" alt="image" src="https://github.com/user-attachments/assets/6bcabd4b-9d60-4926-9df0-928a96d01826" />
+
+
 ```json
 "theme": {
   "mode": "system",
