@@ -1,6 +1,6 @@
 # Kanagawa for Zed
 
-Four Zed themes from the [Kanagawa](https://github.com/rebelot/kanagawa.nvim) palette, based on Hokusai's *Great Wave off Kanagawa*.
+Six Zed themes from the [Kanagawa](https://github.com/rebelot/kanagawa.nvim) palette, based on Hokusai's *Great Wave off Kanagawa*.
 
 ## Themes
 
@@ -22,16 +22,18 @@ Darker and warmer than Wave (`#181616`), with lower saturation. Same syntax role
 
 ![Wave Dragon Theme](./art/wave_dragon.png)
 
-### Lotus
+### Kanagawa Lotus Contrast
 
-Light only. Warm parchment (`#f2ecbc`) with ink-violet keywords and muted gold chrome. Set it as your light theme; dark mode will not use it.
+Based on Kanagawa Lotus, with warm parchment (`#f2ecbc`), ink-violet syntax, and bordered parchment cards for your prompts. Zed uses the same background color for the Project and Agent docks.
 
-![Lotus Light Theme](./art/wave_light.png)
+- **Kanagawa Lotus Contrast Steel Blue** uses pale steel-blue docks (`#ccd9e4`) and a sumi-ink terminal (`#1f1f28`).
+- **Kanagawa Lotus Contrast Navy Blue** uses wave-foam blue docks (`#e2edef`) and a dark navy terminal (`#081845`). Both colors were sampled from *The Great Wave off Kanagawa*.
+- **Kanagawa Lotus Contrast Foam White** uses near-white foam docks (`#f6faf7`) sampled from the painting and a muted navy terminal (`#142a50`).
 
 ```json
 "theme": {
   "mode": "system",
-  "light": "Kanagawa Lotus",
+  "light": "Kanagawa Lotus Contrast Navy Blue",
   "dark": "Kanagawa Dragon"
 }
 ```
@@ -43,6 +45,8 @@ Light only. Warm parchment (`#f2ecbc`) with ink-violet keywords and muted gold c
 
 While developing: Extensions → **Install Dev Extension** → this folder.
 
+To use this checkout as a local theme on macOS or Linux, copy [themes/kanagawa.json](./themes/kanagawa.json) to `~/.config/zed/themes/`. Reload Zed and select **Kanagawa Lotus Contrast Navy Blue**.
+
 ## Activate
 
-Command Palette → `theme selector: toggle` → `Kanagawa Wave`, `Kanagawa Wave Blur`, `Kanagawa Dragon`, or `Kanagawa Lotus`.
+Open `theme selector: toggle` from the Command Palette and select a theme by name.
