@@ -1,6 +1,6 @@
 # Kanagawa for Zed
 
-Five Zed themes from the [Kanagawa](https://github.com/rebelot/kanagawa.nvim) palette, based on Hokusai's *Great Wave off Kanagawa*.
+Six Zed themes from the [Kanagawa](https://github.com/rebelot/kanagawa.nvim) palette, based on Hokusai's *Great Wave off Kanagawa*.
 
 ## Themes
 
@@ -34,6 +34,9 @@ Based on Kanagawa Lotus, with warm parchment (`#f2ecbc`), ink-violet syntax, and
 
 <img width="1862" height="1308" alt="image" src="https://github.com/user-attachments/assets/50f7f7af-6584-4357-a17b-e7aaa3110605" />
 
+### Kanagawa Lotus Contrast Dark
+
+A Solarized-style deep teal editor (`#002b36`) with Foam White docks (`#f6faf7`) and a muted navy terminal (`#142a50`).
 
 ```json
 "theme": {
