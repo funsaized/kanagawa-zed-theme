@@ -1,6 +1,6 @@
 # Kanagawa for Zed
 
-Six Zed themes from the [Kanagawa](https://github.com/rebelot/kanagawa.nvim) palette, based on Hokusai's *Great Wave off Kanagawa*.
+Five Zed themes from the [Kanagawa](https://github.com/rebelot/kanagawa.nvim) palette, based on Hokusai's *Great Wave off Kanagawa*.
 
 ## Themes
 
@@ -27,13 +27,12 @@ Darker and warmer than Wave (`#181616`), with lower saturation. Same syntax role
 Based on Kanagawa Lotus, with warm parchment (`#f2ecbc`), ink-violet syntax, and bordered parchment cards for your prompts. Zed uses the same background color for the Project and Agent docks.
 
 - **Kanagawa Lotus Contrast Steel Blue** uses pale steel-blue docks (`#ccd9e4`) and a sumi-ink terminal (`#1f1f28`).
-- **Kanagawa Lotus Contrast Navy Blue** uses wave-foam blue docks (`#e2edef`) and a dark navy terminal (`#081845`). Both colors were sampled from *The Great Wave off Kanagawa*.
 - **Kanagawa Lotus Contrast Foam White** uses near-white foam docks (`#f6faf7`) sampled from the painting and a muted navy terminal (`#142a50`).
 
 ```json
 "theme": {
   "mode": "system",
-  "light": "Kanagawa Lotus Contrast Navy Blue",
+  "light": "Kanagawa Lotus Contrast Foam White",
   "dark": "Kanagawa Dragon"
 }
 ```
@@ -45,7 +44,7 @@ Based on Kanagawa Lotus, with warm parchment (`#f2ecbc`), ink-violet syntax, and
 
 While developing: Extensions → **Install Dev Extension** → this folder.
 
-To use this checkout as a local theme on macOS or Linux, copy [themes/kanagawa.json](./themes/kanagawa.json) to `~/.config/zed/themes/`. Reload Zed and select **Kanagawa Lotus Contrast Navy Blue**.
+To use this checkout as a local theme on macOS or Linux, copy [themes/kanagawa.json](./themes/kanagawa.json) to `~/.config/zed/themes/`. Reload Zed and select **Kanagawa Lotus Contrast Steel Blue** or **Kanagawa Lotus Contrast Foam White**.
 
 ## Activate
 
