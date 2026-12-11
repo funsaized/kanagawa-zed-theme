@@ -36,7 +36,7 @@ Based on Kanagawa Lotus, with warm parchment (`#f2ecbc`), ink-violet syntax, and
 
 ### Kanagawa Lotus Contrast Dark
 
-A Solarized-style deep teal editor (`#002b36`) with Foam White docks (`#f6faf7`) and a muted navy terminal (`#142a50`).
+A Solarized-style deep teal editor (`#002b36`) with Foam White docks (`#f6faf7`) and a sumi-ink terminal (`#1f1f28`).
 
 ```json
 "theme": {
