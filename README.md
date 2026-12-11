@@ -27,7 +27,13 @@ Darker and warmer than Wave (`#181616`), with lower saturation. Same syntax role
 Based on Kanagawa Lotus, with warm parchment (`#f2ecbc`), ink-violet syntax, and bordered parchment cards for your prompts. Zed uses the same background color for the Project and Agent docks.
 
 - **Kanagawa Lotus Contrast Steel Blue** uses pale steel-blue docks (`#ccd9e4`) and a sumi-ink terminal (`#1f1f28`).
+
+<img width="1860" height="1305" alt="image" src="https://github.com/user-attachments/assets/aea8c810-1aec-481f-94e7-dd515c760aa7" />
+
 - **Kanagawa Lotus Contrast Foam White** uses near-white foam docks (`#f6faf7`) sampled from the painting and a muted navy terminal (`#142a50`).
+
+<img width="1862" height="1308" alt="image" src="https://github.com/user-attachments/assets/50f7f7af-6584-4357-a17b-e7aaa3110605" />
+
 
 ```json
 "theme": {
