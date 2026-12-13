@@ -1,7 +1,7 @@
 id = "kanagawa-wave-blur-theme"
 name = "Kanagawa"
 schema_version = 1
-version = "0.2.0"
+version = "0.3.0"
 authors = ["Sai Nimmagadda <https://github.com/funsaized>"]
 description = "Kanagawa for Zed — Wave, Wave Blur, Dragon, Lotus, and Lotus Contrast in Steel Blue, Foam White, and Dark."
 repository = "https://github.com/funsaized/kanagawa-zed-theme"
