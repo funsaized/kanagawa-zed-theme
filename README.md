@@ -44,9 +44,25 @@ Based on Kanagawa Lotus, with warm parchment (`#f2ecbc`), ink-violet syntax, and
 
 <img width="1860" height="1305" alt="image" src="https://github.com/user-attachments/assets/aea8c810-1aec-481f-94e7-dd515c760aa7" />
 
+```json
+"theme": {
+  "mode": "light",
+  "light": "Kanagawa Lotus Contrast Steel Blue",
+  "dark": "Kanagawa Lotus Contrast Dark"
+}
+```
+
 - **Kanagawa Lotus Contrast Foam White** uses near-white foam docks (`#f6faf7`) sampled from the painting and a muted navy terminal (`#142a50`).
 
 <img width="1862" height="1308" alt="image" src="https://github.com/user-attachments/assets/50f7f7af-6584-4357-a17b-e7aaa3110605" />
+
+```json
+"theme": {
+  "mode": "light",
+  "light": "Kanagawa Lotus Contrast Foam White",
+  "dark": "Kanagawa Lotus Contrast Dark"
+}
+```
 
 ### Kanagawa Lotus Contrast Dark
 
@@ -54,10 +70,9 @@ A Solarized-style deep teal editor (`#002b36`) with Foam White docks (`#f6faf7`)
 
 <img width="1854" height="1079" alt="image" src="https://github.com/user-attachments/assets/6bcabd4b-9d60-4926-9df0-928a96d01826" />
 
-
 ```json
 "theme": {
-  "mode": "system",
+  "mode": "dark",
   "light": "Kanagawa Lotus Contrast Foam White",
   "dark": "Kanagawa Lotus Contrast Dark"
 }
