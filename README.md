@@ -1,6 +1,6 @@
 # Kanagawa for Zed
 
-Six Zed themes from the [Kanagawa](https://github.com/rebelot/kanagawa.nvim) palette, based on Hokusai's *Great Wave off Kanagawa*.
+Seven Zed themes from the [Kanagawa](https://github.com/rebelot/kanagawa.nvim) palette, based on Hokusai's *Great Wave off Kanagawa*.
 
 ## Themes
 
@@ -21,6 +21,20 @@ Same syntax as Wave, but chrome is transparent with `background.appearance: blur
 Darker and warmer than Wave (`#181616`), with lower saturation. Same syntax roles, quieter colors. Built for long sessions.
 
 ![Wave Dragon Theme](./art/wave_dragon.png)
+
+### Lotus
+
+Light only. Warm parchment (`#f2ecbc`) with ink-violet keywords and muted gold chrome. Set it as your light theme; dark mode will not use it.
+
+![Lotus Light Theme](./art/wave_light.png)
+
+```json
+"theme": {
+  "mode": "system",
+  "light": "Kanagawa Lotus",
+  "dark": "Kanagawa Dragon"
+}
+```
 
 ### Kanagawa Lotus Contrast
 
@@ -45,7 +59,7 @@ A Solarized-style deep teal editor (`#002b36`) with Foam White docks (`#f6faf7`)
 "theme": {
   "mode": "system",
   "light": "Kanagawa Lotus Contrast Foam White",
-  "dark": "Kanagawa Dragon"
+  "dark": "Kanagawa Lotus Contrast Dark"
 }
 ```
 
@@ -56,7 +70,7 @@ A Solarized-style deep teal editor (`#002b36`) with Foam White docks (`#f6faf7`)
 
 While developing: Extensions → **Install Dev Extension** → this folder.
 
-To use this checkout as a local theme on macOS or Linux, copy [themes/kanagawa.json](./themes/kanagawa.json) to `~/.config/zed/themes/`. Reload Zed and select **Kanagawa Lotus Contrast Steel Blue** or **Kanagawa Lotus Contrast Foam White**.
+To use this checkout as a local theme on macOS or Linux, copy [themes/kanagawa.json](./themes/kanagawa.json) to `~/.config/zed/themes/`. Reload Zed and select a theme by name.
 
 ## Activate
 
